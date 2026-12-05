@@ -311,6 +311,38 @@ window.LVSM_CAMERAS = [
     "publicOrder": 8
   },
   {
+    "id": "malbusca-sunset",
+    "name": "Malbusca-Sunset",
+    "region": null,
+    "type": "hls",
+    "preview": "./assets/previews/malbusca-sunset.jpeg",
+    "fallbackImage": "./assets/fallback/malbusca-sunset.jpg",
+    "message": null,
+    "status": null,
+    "operationalState": "public",
+    "publicVisibility": "public",
+    "publicMedia": "stream",
+    "commissioned": "2026-07",
+    "position": {
+      "lat": 36.949996,
+      "lon": -25.084399,
+      "bearing": 280,
+      "fov": 100
+    },
+    "sponsor": {
+      "name": "Donna Corália Pastelaria",
+      "logo": "./assets/sponsors/donna-coralia.jpeg",
+      "url": null,
+      "label": "Sponsor"
+    },
+    "support": null,
+    "enabled": true,
+    "url": "https://malbusca-sunset-cam.livesantamaria.org/cam1/index.m3u8",
+    "streamUrl": "https://malbusca-sunset-cam.livesantamaria.org/cam1hq/index.m3u8",
+    "previewStreamUrl": "https://malbusca-sunset-cam.livesantamaria.org/cam1/index.m3u8",
+    "publicOrder": 12
+  },
+  {
     "id": "praia-malbusca",
     "name": "Praia-Malbusca",
     "region": null,
