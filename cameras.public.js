@@ -332,10 +332,13 @@ window.LVSM_CAMERAS = [
     "sponsor": {
       "name": "Donna Corália Pastelaria",
       "logo": "./assets/sponsors/donna-coralia.jpeg",
-      "url": null,
+      "url": "https://donnacoralia.pt/",
       "label": "Sponsor"
     },
-    "support": null,
+    "support": {
+      "name": "Gualdino Melo",
+      "label": "Apoio"
+    },
     "enabled": true,
     "url": "https://malbusca-sunset-cam.livesantamaria.org/cam1/index.m3u8",
     "streamUrl": "https://malbusca-sunset-cam.livesantamaria.org/cam1hq/index.m3u8",
