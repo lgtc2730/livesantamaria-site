@@ -6,8 +6,17 @@ const TIMELAPSE_SOURCES = [
   {
     id: "malbusca-sunset",
     baseUrl: "https://malbusca-sunset-timelapse.livesantamaria.org"
+  },
+  {
+    id: "marina-club-motard",
+    baseUrl: "https://marina-club-motard-timelapse.livesantamaria.org"
   }
 ];
+
+const TIMELAPSE_CAMERA_NAMES = new Map([
+  ["malbusca-sunset-cam", "Malbusca-Sunset"],
+  ["marina-club-motard-cam", "Marina – Clube Motard"]
+]);
 
 function timelapseUrl(path, baseUrl = "") {
   if (!path) return "";
@@ -87,6 +96,7 @@ async function loadTimelapseIndex() {
     (data.cameras || []).forEach(cam => {
       cameras.push({
         ...cam,
+        name: TIMELAPSE_CAMERA_NAMES.get(cam.id) ?? cam.name,
         sourceId: source.id,
         baseUrl: source.baseUrl,
         indexUpdated: data.updated || ""
