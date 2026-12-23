@@ -52,17 +52,22 @@ const TIMELAPSE_SOURCES = [
   {
     id: "malbusca-sunset",
     baseUrl: "https://malbusca-sunset-timelapse.livesantamaria.org"
+  },
+  {
+    id: "marina-club-motard",
+    baseUrl: "https://marina-club-motard-timelapse.livesantamaria.org"
   }
 ];
 ```
 
-Cada entrada representa uma fonte/nó de Timelapse.
+Cada entrada representa uma fonte/nó de Timelapse. O `source.id` identifica a origem; o `cam.id` recebido no índice mantém-se intacto e identifica a câmara no selector. Os nomes públicos Malbusca-Sunset e Marina – Clube Motard são aplicados no frontend por `cam.id`, sem alterar os identificadores ou os índices dos nós.
 
-Actualmente existem duas fontes activas:
+Actualmente existem três fontes configuradas:
 
 ```text
 anjos-porto
 malbusca-sunset
+marina-club-motard
 ```
 
 com base em:
@@ -70,6 +75,7 @@ com base em:
 ```text
 https://anjos-timelapse.livesantamaria.org
 https://malbusca-sunset-timelapse.livesantamaria.org
+https://marina-club-motard-timelapse.livesantamaria.org
 ```
 
 ---
@@ -402,6 +408,10 @@ const TIMELAPSE_SOURCES = [
   {
     id: "malbusca-sunset",
     baseUrl: "https://malbusca-sunset-timelapse.livesantamaria.org"
+  },
+  {
+    id: "marina-club-motard",
+    baseUrl: "https://marina-club-motard-timelapse.livesantamaria.org"
   }
 ];
 ```
@@ -572,14 +582,15 @@ Ou, na forma curta adoptada pelo projecto:
 Estado conhecido à data desta documentação:
 
 ```text
-Fontes Timelapse activas: anjos-porto, malbusca-sunset
+Fontes Timelapse configuradas: anjos-porto, malbusca-sunset, marina-club-motard
 Domínios: https://anjos-timelapse.livesantamaria.org
           https://malbusca-sunset-timelapse.livesantamaria.org
+          https://marina-club-motard-timelapse.livesantamaria.org
 Frontend: timelapse.js
 Consumo principal: /index.json
 ```
 
-O frontend agrega os índices dos dois nós e tolera a indisponibilidade parcial de uma fonte.
+O frontend agrega os índices dos três nós e tolera a indisponibilidade parcial de uma fonte.
 
 ---
 
